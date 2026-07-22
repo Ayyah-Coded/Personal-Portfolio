@@ -1,0 +1,59 @@
+export const projects = [
+  {
+    id: 1,
+    title: '',
+    description: '',
+    image: '',
+    category: '',
+    technologies: [],
+    metrics: '',
+    demoUrl: '',
+    githubUrl: ''
+  },
+  {
+    id: 2,
+    title: '',
+    description: '',
+    image: '',
+    category: '',
+    technologies: [],
+    metrics: '',
+    demoUrl: '',
+    githubUrl: ''
+  },
+  {
+    id: 3,
+    title: '',
+    description: '',
+    image: '',
+    category: '',
+    technologies: [],
+    metrics: '',
+    demoUrl: '',
+    githubUrl: ''
+  },
+  {
+    id: 4,
+    title: '',
+    description: '',
+    image: '',
+    category: '',
+    technologies: [],
+    metrics: '',
+    demoUrl: '',
+    githubUrl: ''
+  },
+  {
+    id: 5,
+    title: '',
+    description: '',
+    image: '',
+    category: '',
+    technologies: [],
+    metrics: '',
+    demoUrl: '',
+    githubUrl: ''
+  },
+];
+
+export const categories = ['All', 'Web Apps', 'UI Components', 'Full Stack'];
