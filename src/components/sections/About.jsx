@@ -1,13 +1,21 @@
-import { Code2, Download, Sparkles } from "lucide-react";
-
-
 import { FadeIn } from "../animations/FadeIn";
-import { ABOUT_STATS, PERSONAL_INFO, skills } from "../../utils/constants";
+import { Code2, Download, Sparkles } from "lucide-react";
+import { ABOUT_STATS, PERSONAL_INFO } from "../../utils/constants";
 import { RadialGradientBackground } from "../backgrounds/RadialGradientBackground";
+import { SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from "react-icons/si";
 
 
 
 const About = () => {
+
+  const skills = [
+    { name: 'React.js', icon: SiReact, color: '#61DAFB' },
+    { name: 'Next.js', icon: SiNextdotjs, color: '#000000' },
+    { name: 'Typescript', icon: SiTypescript, color: '#3178C6' },
+    { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
+    { name: 'Node.js', icon: SiNodedotjs, color: '#339933' },
+    { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
+  ];
 
   return (
     <section id="about" className="relative py-20 bg-black overflow-hidden">

@@ -1,11 +1,31 @@
 import { skills } from "../../data/skills";
 import { FadeIn } from "../animations/FadeIn";
-import { skillCategories } from "../../utils/constants";
 
 import * as Icons from "lucide-react";
 
 
 const Skills = () => {
+
+  const skillCategories = {
+    'Frontend Development': [
+      skills.find(s => s.name === 'Redux'),
+      skills.find(s => s.name === 'Next.js'),
+      skills.find(s => s.name === 'React.js'),
+      skills.find(s => s.name === 'Javascript'),
+      skills.find(s => s.name === 'Typescript'),
+      skills.find(s => s.name === 'Tailwind CSS'),
+    ].filter(Boolean),
+    'Backend & APIs': [
+      skills.find(s => s.name === 'Node.js'),
+      skills.find(s => s.name === 'REST APIs'),
+    ].filter(Boolean),
+    'Tools & Others': [
+      skills.find(s => s.name === 'Vite'),
+      skills.find(s => s.name === 'Figma'),
+      skills.find(s => s.name === 'Git & Github'),
+      skills.find(s => s.name === 'Responsive Design'),
+    ].filter(Boolean)
+  }
 
   const getProficiencyLevel = (level) => {
     const levels = {
@@ -51,7 +71,7 @@ const Skills = () => {
 
         {/* Skills Categories */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {Object.entries(skillCategories).map(([category, categorySkills], categoryIndex) => {
+          {Object.entries(skillCategories).map(([category, categorySkills], categoryIndex) => (
             <FadeIn key={category} delay={categoryIndex * 100}>
               <div
                 className="relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300 group"
@@ -63,12 +83,12 @@ const Skills = () => {
 
                 {/* Skills List */}
                 <div className="space-y-5">
-                  {categorySkills.map((skill, skillIndex) => {
+                  {categorySkills.map((skill) => {
                     const IconComponent = Icons[skill.icon] || Icons.Code2;
                     const proficiency = getProficiencyLevel(skill.level);
 
                     return (
-                      <div className="space-y-2">
+                      <div key={skill.name} className="space-y-2">
                         <div className="flex items-center justify-between">
                           <div className="flex items-center gap-3">
                             <div className="p-2 bg-white/5 rounded-lg">
@@ -88,7 +108,7 @@ const Skills = () => {
                           </span>
                         </div>
 
-                        <div className="relative h-[1.5] bg-white/5 rounded-full overflow-hidden">
+                        <div className="relative h-[1.5px] bg-white/5 rounded-full overflow-hidden">
                           <div
                             className="absolute top-0 left-0 h-full bg-linear-to-r from-primary/10 to-primary/80 rounded-full transition-all duration-1000 ease-out"
                             style={{ width: `${proficiency}%` }}>
@@ -103,7 +123,7 @@ const Skills = () => {
                 <div className="absolute inset-0 bg-linear-to-br from-primary/0 to-primary/5 group-hover:from-primary/5 group-hover:to-primary/5 rounded-2xl transition-all duration-300 pointer-events-none"></div>
               </div>
             </FadeIn>
-          })}
+          ))}
         </div>
       </div>
     </section>

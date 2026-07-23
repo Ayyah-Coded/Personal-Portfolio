@@ -1,84 +1,84 @@
 export const skills = [
   {
     id: 1,
-    name: '',
+    name: 'React.js',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 2,
-    name: '',
+    name: 'Next.js',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 3,
-    name: '',
+    name: 'Redux',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 4,
-    name: '',
+    name: 'Javascript',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 5,
-    name: '',
+    name: 'Typescript',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 6,
-    name: '',
+    name: 'Tailwind CSS',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 7,
-    name: '',
+    name: 'Node.js',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 8,
-    name: '',
+    name: 'REST APIs',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 9,
-    name: '',
+    name: 'Vite',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 10,
-    name: '',
+    name: 'Figma',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 11,
-    name: '',
+    name: 'Git & Github',
     icon: '',
     level: '',
     experience: ''
   },
   {
     id: 12,
-    name: '',
+    name: 'Responsive Design',
     icon: '',
     level: '',
     experience: ''

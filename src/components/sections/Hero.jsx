@@ -4,9 +4,9 @@ import { scrollToSection } from "../../hooks/useScrollSpy";
 import { RadialGradientBackground } from "../backgrounds/RadialGradientBackground";
 
 
-import { Star } from "lucide-react";
+import { ChevronDown, Star } from "lucide-react";
 import { SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss } from "react-icons/si";
-import { ChevronDown } from "lucide-react";
+
 
 
 const Hero = () => {
