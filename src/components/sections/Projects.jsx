@@ -1,6 +1,6 @@
 import React, { useRef, useState } from "react";
-import { FadeIn } from "../animations/FadeIn";
-import { ProjectCard } from "../ui/ProjectCard";
+import FadeIn from "../animations/FadeIn";
+import ProjectCard from "../ui/ProjectCard";
 import { projects, categories } from "../../data/projects";
 import { Briefcase, ChevronLeft, ChevronRight, Globe, Palette, Target, Zap } from "lucide-react";
 

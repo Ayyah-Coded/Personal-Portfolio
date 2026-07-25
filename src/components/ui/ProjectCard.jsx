@@ -1,4 +1,5 @@
-import { ExternalLink, Github, TrendingUp } from "lucide-react";
+import { ExternalLink, TrendingUp } from "lucide-react";
+import { SiGithub } from "@icons-pack/react-simple-icons";
 
 
 
@@ -33,7 +34,7 @@ const ProjectCard = ({ project }) => {
               rel='noopener noreferrer' title="View Code"
               className="p-2.5 bg-white/10 backdrop-blur-md rounded-lg border border-white/20 hover:bg-primary/30 hover:border-primary/50 transition-all duration-300 hover:scale-110"
             >
-              <Github className="w-4 h-4 text-white" />
+              <SiGithub className="w-4 h-4 text-white" />
             </a>
           )}
         </div>
@@ -56,9 +57,9 @@ const ProjectCard = ({ project }) => {
         </div>
 
         <div className="flex flex-wrap gap-2">
-          {technologies.map((tech, index) => (
+          {technologies?.map((tech) => (
             <span
-              key={index}
+              key={tech}
               className="px-3 py-1 text-sm font-medium text-primary bg-primary/10 border border-primary/20 rounded-lg hover:bg-primary/20 transition-colors duration-200"
             >
               {tech}

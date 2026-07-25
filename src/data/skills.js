@@ -2,85 +2,85 @@ export const skills = [
   {
     id: 1,
     name: 'React.js',
-    icon: '',
-    level: '',
-    experience: ''
+    icon: 'Code2',
+    level: 'Expert',
+    experience: '3+ years'
   },
   {
     id: 2,
-    name: 'Next.js',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Tailwind CSS',
+    icon: 'Palette',
+    level: 'Expert',
+    experience: '2+ years'
   },
   {
     id: 3,
-    name: 'Redux',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'JavaScript',
+    icon: 'FileCode',
+    level: 'Expert',
+    experience: '3+ years'
   },
   {
     id: 4,
-    name: 'Javascript',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Typescript',
+    icon: 'FileType',
+    level: 'Advanced',
+    experience: '2+ years'
   },
   {
     id: 5,
-    name: 'Typescript',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Next.js',
+    icon: 'Zap',
+    level: 'Advanced',
+    experience: '2+ years'
   },
   {
     id: 6,
-    name: 'Tailwind CSS',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Node.js',
+    icon: 'Server',
+    level: 'Advanced',
+    experience: '3+ years'
   },
   {
     id: 7,
-    name: 'Node.js',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Git & Github',
+    icon: 'GitBranch',
+    level: 'Advanced',
+    experience: '2+ years'
   },
   {
     id: 8,
     name: 'REST APIs',
-    icon: '',
-    level: '',
-    experience: ''
+    icon: 'Globe',
+    level: 'Advanced',
+    experience: '3+ years'
   },
   {
     id: 9,
-    name: 'Vite',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Responsive Design',
+    icon: 'Smartphone',
+    level: 'Expert',
+    experience: '3+ years'
   },
   {
     id: 10,
     name: 'Figma',
-    icon: '',
-    level: '',
-    experience: ''
+    icon: 'Figma',
+    level: 'Advanced',
+    experience: '2+ years'
   },
   {
     id: 11,
-    name: 'Git & Github',
-    icon: '',
-    level: '',
-    experience: ''
+    name: 'Vite',
+    icon: 'Rocket',
+    level: 'Advanced',
+    experience: '2+ years'
   },
   {
     id: 12,
     name: 'Responsive Design',
-    icon: '',
-    level: '',
-    experience: ''
+    icon: 'Rocket',
+    level: 'Advanced',
+    experience: '2+ years'
   },
 ];

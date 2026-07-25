@@ -1,7 +1,7 @@
-import { FadeIn } from "../animations/FadeIn";
-import { PERSON_INFO, STATS } from "../../utils/constants"
+import FadeIn from "../animations/FadeIn";
+import { PERSONAL_INFO, STATS } from "../../utils/constants"
 import { scrollToSection } from "../../hooks/useScrollSpy";
-import { RadialGradientBackground } from "../backgrounds/RadialGradientBackground";
+import RadialGradientBackground from "../backgrounds/RadialGradientBackground";
 
 
 import { ChevronDown, Star } from "lucide-react";
@@ -26,7 +26,7 @@ const Hero = () => {
               >
                 <Star className="w-4 h-4 text-white fill-white" />
                 <span className="text-xs md:text-sm text-white tracking-[1.2px]">
-                  {PERSON_INFO.title} | Based in {PERSON_INFO.location}
+                  {PERSONAL_INFO.title} | Based in {PERSONAL_INFO.location}
                 </span>
               </div>
             </FadeIn>

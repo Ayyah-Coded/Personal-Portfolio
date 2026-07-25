@@ -1,32 +1,38 @@
 export const services = [
   {
     id: 1,
-    title: '',
-    description: ''
+    icon: 'Layout',
+    title: 'Backend Development',
+    description: 'Building scalable and high-performant web applications using Node.js, Express, RESTful APIs, GraphQL with best practices'
   },
   {
     id: 2,
-    title: '',
-    description: ''
+    icon: 'Smartphone',
+    title: 'Responsive Design',
+    description: 'Creating mobile-first, responsive interfaces that work seamlessly across all devices and screen sizes with exceptional user experience'
   },
   {
     id: 3,
-    title: '',
-    description: ''
+    icon: 'Code2',
+    title: 'Custom Components',
+    description: 'Developing reusable, scalable component libraries and design systems that maintain consistency'
   },
   {
     id: 4,
-    title: '',
-    description: ''
+    icon: 'Palette',
+    title: 'UI/UX Design',
+    description: 'Designing intuitive and visually appealing user interfaces with a focus on usability, accessibility and modern asthethics'
   },
   {
     id: 5,
-    title: '',
-    description: ''
+    icon: 'Zap',
+    title: 'Performance Optimization',
+    description: 'Optimizing web applications for speed and efficiency through code splitting, lazy loading, and best practices'
   },
   {
     id: 6,
-    title: '',
-    description: ''
+    icon: 'GitBranch',
+    title: 'Code Review',
+    description: 'Providing expert code reviews, architecture consulting, and technical guidance to improve skills and knowledge'
   },
 ]

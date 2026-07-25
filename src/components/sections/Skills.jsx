@@ -1,5 +1,5 @@
+import FadeIn from "../animations/FadeIn";
 import { skills } from "../../data/skills";
-import { FadeIn } from "../animations/FadeIn";
 
 import * as Icons from "lucide-react";
 

@@ -29,7 +29,7 @@ export const ABOUT_STATS = [
   { label: 'Github Stars', value: '100+' },
 ];
 
-export const MY_LINKS = [
+export const NAV_LINKS = [
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },

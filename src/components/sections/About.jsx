@@ -1,7 +1,7 @@
-import { FadeIn } from "../animations/FadeIn";
+import FadeIn from "../animations/FadeIn";
 import { Code2, Download, Sparkles } from "lucide-react";
 import { ABOUT_STATS, PERSONAL_INFO } from "../../utils/constants";
-import { RadialGradientBackground } from "../backgrounds/RadialGradientBackground";
+import RadialGradientBackground from "../backgrounds/RadialGradientBackground";
 import { SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from "react-icons/si";
 
 
