@@ -57,28 +57,49 @@ export const skills = [
   },
   {
     id: 9,
-    name: 'Responsive Design',
+    name: 'Docker',
     icon: 'Smartphone',
     level: 'Expert',
     experience: '3+ years'
   },
   {
     id: 10,
-    name: 'Figma',
+    name: 'Authentication services',
     icon: 'Figma',
     level: 'Advanced',
     experience: '2+ years'
   },
   {
     id: 11,
-    name: 'Vite',
+    name: 'RabbitMQ',
     icon: 'Rocket',
     level: 'Advanced',
     experience: '2+ years'
   },
   {
     id: 12,
-    name: 'Responsive Design',
+    name: 'AWS',
+    icon: 'Rocket',
+    level: 'Advanced',
+    experience: '2+ years'
+  },
+  {
+    id: 13,
+    name: 'Redis caching',
+    icon: 'Rocket',
+    level: 'Advanced',
+    experience: '2+ years'
+  },
+  {
+    id: 14,
+    name: 'Microservices',
+    icon: 'Rocket',
+    level: 'Advanced',
+    experience: '2+ years'
+  },
+  {
+    id: 15,
+    name: 'Kubernetes',
     icon: 'Rocket',
     level: 'Advanced',
     experience: '2+ years'

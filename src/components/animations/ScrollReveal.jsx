@@ -2,7 +2,7 @@ import { useScrollReveal } from "../../hooks/useScrollReveal";
 
 
 
-const ScrollReveal = (children, animation = 'fadeUp', delay = 0, duration = 700) => {
+const ScrollReveal = ({ children, animation = 'fadeUp', delay = 0, duration = 700 }) => {
   const { ref, isVisible } = useScrollReveal({ threshold: 0.1 });
 
   const animationClasses = {
@@ -16,7 +16,7 @@ const ScrollReveal = (children, animation = 'fadeUp', delay = 0, duration = 700)
   const visibleClasses = 'opacity-100 translate-y-0 traslate-x-0 scale-100';
   return (
     <div ref={ref}
-      className={`transition-all ease-out ${isVisible ? visibleClasses : animationClasses(animation)}`}
+      className={`transition-all ease-out ${isVisible ? visibleClasses : animationClasses[animation]}`}
       style={{ transitionDuration: `${duration}ms`, transitionDelay: `${delay}ms` }}
     >
       {children}

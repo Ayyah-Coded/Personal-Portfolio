@@ -14,7 +14,7 @@ const FadeIn = ({ children, delay = 0, duration = 500, threshold = 0.1 }) => {
       },
       {
         threshold,
-        rootMargin: '0px 0px -50px 0px'
+        rootMargin: '0px 0px -10px 0px'
       }
     );
 
@@ -22,7 +22,7 @@ const FadeIn = ({ children, delay = 0, duration = 500, threshold = 0.1 }) => {
       observer.observe(elementRef.current)
     };
 
-    return observer.disconnect();
+    return (() => observer.disconnect());
   }, [threshold, isVisible])
   return (
     <div

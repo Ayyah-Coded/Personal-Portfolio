@@ -36,7 +36,7 @@ const Navbar = () => {
         }`}
       style={{ transform: 'translate3d(0, 0, 0)' }}
     >
-      <div className="max-w-[1320px] mx-auto px-5">
+      <div className="max-w-[1320px] mx-auto px-16">
         <div className="flex items-center justify-between">
           {/* logo */}
           <div className="flex items-center gap-4">
@@ -54,7 +54,7 @@ const Navbar = () => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-7">
-            {NAV_LINKS.map((link) => {
+            {NAV_LINKS.map((link) => (
               <button
                 key={link.id}
                 onClick={() => handleNavClick(link.id)}
@@ -65,14 +65,14 @@ const Navbar = () => {
               >
                 {link.label}
               </button>
-            })}
+            ))}
           </nav>
 
           {/* CTA Button */}
           <div className="hidden md:flex items-center gap-2">
             <button
               onClick={() => handleNavClick('contact')}
-              className="px-7 py-3.5 bg-white text-[#212121] font-medium text-base rounded-[17px]
+              className="px-4 py-3 bg-white text-[#212121] font-medium text-base rounded-[17px]
               border border-white hover:bg-white/90 transition-all duration-300"
             >
               Hire Me
@@ -96,7 +96,7 @@ const Navbar = () => {
       {/* Mobile Menu */}
       <div className={`md:hidden transition-all duration-300 overflow-hidden ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'} `}>
         <div className="bg-black/95 backdrop-blur-lg border-t border-white/10 px-5 py-6 space-y-3">
-          {NAV_LINKS.map((link) => {
+          {NAV_LINKS.map((link) => (
             <button
               key={link.id}
               onClick={() => handleNavClick(link.id)}
@@ -107,7 +107,7 @@ const Navbar = () => {
             >
               {link.label}
             </button>
-          })}
+          ))}
 
           <button
             onClick={() => handleNavClick('contact')}

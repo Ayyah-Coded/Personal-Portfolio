@@ -4,8 +4,8 @@ export const projects = [
     title: 'Grandis-Store',
     description: 'An event-driven e-commerce platform demonstrating scalable backend architecture, secure payments, and cloud-ready deployment.',
     image: '/images/projects/project1.png',
-    category: 'Full Stack',
-    technologies: ['Next.js', 'TypeScript', 'Node.js', 'Apache Kafka', 'Stripe',],
+    category: 'Web Apps',
+    technologies: ['Apache Kafka', 'Node.js', 'Stripe', 'TypeScript'],
     metrics: '40% increase in conversion',
     demoUrl: '#',
     githubUrl: 'https://github.com/Ayyah-Coded/Grandis-Commerce'
@@ -26,8 +26,8 @@ export const projects = [
     title: 'ResumeFlow',
     description: 'A full-stack, AI-powered resume builder that helps users create professional, ATS-friendly resumes with AI-assisted content generation, live preview, theming, and shareable resume links.',
     image: '/images/projects/project3.png',
-    category: 'Web Apps',
-    technologies: ['Node.js', 'shadcn/ui', 'Google GenAI SDK', 'PostgreSQL'],
+    category: 'Mobile',
+    technologies: ['Node.js', 'shadcn/ui', 'Gemini SDK', 'PostgreSQL'],
     metrics: '1K+ monthly active user',
     demoUrl: '#',
     githubUrl: 'https://github.com/Ayyah-Coded/ResumeFlow'
@@ -37,7 +37,7 @@ export const projects = [
     title: 'Admin Dashboard',
     description: 'Real-time inventory dashboard with data visualization, revenue analysis, and customer management.',
     image: '/images/projects/project4.png',
-    category: 'UI Components',
+    category: 'Web Apps',
     technologies: ['Next.js', 'Clerk', 'shadcn/ui', 'Tailwind CSS'],
     metrics: '85% customer retention',
     demoUrl: '#',
@@ -48,7 +48,7 @@ export const projects = [
     title: 'Portfolio Template',
     description: 'Modern, customizable portfolio template for developers with dark mode and dewnloaded functionality',
     image: '/images/projects/project5.png',
-    category: 'Full Stack',
+    category: 'Backend Services',
     technologies: ['React', 'Framer Motion', 'Tailwind', 'Vite'],
     metrics: '500+ monthly active user',
     demoUrl: '#',
@@ -56,4 +56,4 @@ export const projects = [
   },
 ];
 
-export const categories = ['All', 'Web Apps', 'UI Components', 'Full Stack'];
+export const categories = ['All', 'Web Apps', 'Backend Services', 'Mobile'];

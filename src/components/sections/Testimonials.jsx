@@ -38,19 +38,19 @@ const Testimonials = () => {
     { value: '5*', label: 'Average Rating' },
   ];
   return (
-    <section id="testimonials" className="relative py-20 bg-black overflow-hidden">
+    <section id="testimonials" className="relative py-4 pt-12 bg-black overflow-hidden">
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary/10 opacity-90 rounded-full blur-3xl" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeIn delay={0}>
-          <div className="text-center mb-16">
+          <div className="text-center mb-8">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
               <Quote className="w-4 h-4 text-primary" />
               <span className="text-sm text-primary font-medium tracking-wider uppercase">Testimonials</span>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-normal text-white mb-4 max-w-xl mx-auto">
+            <h2 className="text-4xl lg:text-5xl font-normal text-white mb-2 max-w-xl mx-auto">
               Trusted by Forward-Thinking Teams
             </h2>
             <p className="text-lg text-white/60 max-w-xl mx-auto">
@@ -74,7 +74,7 @@ const Testimonials = () => {
                     style={{ scrollSnapAlign: 'start' }}
                   >
                     <div className="max-w-4xl mx-auto">
-                      <div className="flex flex-col md:flex-row gap-6 items-stretch">
+                      <div className="flex flex-col md:flex-row gap-24 items-stretch">
                         {/* Image Section */}
                         <div className="relative w-full md:w-1/3">
                           <div className="relative h-72 rounded-2xl overflow-hidden">
@@ -131,7 +131,7 @@ const Testimonials = () => {
               </div>
             </div>
 
-            <div className="flex items-center justify-center gap-2 mt-10">
+            <div className="flex items-center justify-center gap-2 mt-4">
               {testimonials.map((_, i) => (
                 <button key={i}
                   onClick={() => scrollToIndex(i)}
@@ -143,7 +143,7 @@ const Testimonials = () => {
 
             <button
               onClick={prevTestimonial}
-              className="flex absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 lg:-translate-x-4 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-white/20 transition-all duration-300 z-10"
+              className="flex absolute left-16 top-1/2 -translate-y-1/2 -translate-x-2 lg:-translate-x-1 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-white/20 transition-all duration-300 z-10"
               aria-label="Previous testimonial"
             >
               <ChevronLeft className="w-6 h-6 text-white" />
@@ -151,7 +151,7 @@ const Testimonials = () => {
 
             <button
               onClick={nextTestimonial}
-              className="flex absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 lg:translate-x-4 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-white/20 transition-all duration-300 z-10"
+              className="flex absolute right-16 top-1/2 -translate-y-1/2 translate-x-2 lg:translate-x-1 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-white/20 transition-all duration-300 z-10"
               aria-label="Next testimonial"
             >
               <ChevronRight className="w-6 h-6 text-white" />

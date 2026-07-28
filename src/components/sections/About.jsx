@@ -1,32 +1,32 @@
 import FadeIn from "../animations/FadeIn";
 import { Code2, Download, Sparkles } from "lucide-react";
-import { ABOUT_STATS, PERSONAL_INFO } from "../../utils/constants";
+import { PERSONAL_INFO } from "../../utils/constants";
 import RadialGradientBackground from "../backgrounds/RadialGradientBackground";
-import { SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from "react-icons/si";
+//import { SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss, SiTypescript } from "react-icons/si";
 
 
 
 const About = () => {
 
-  const skills = [
-    { name: 'React.js', icon: SiReact, color: '#61DAFB' },
-    { name: 'Next.js', icon: SiNextdotjs, color: '#000000' },
-    { name: 'Typescript', icon: SiTypescript, color: '#3178C6' },
-    { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
-    { name: 'Node.js', icon: SiNodedotjs, color: '#339933' },
-    { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
-  ];
+  // const skills = [
+  //   { name: 'React.js', icon: SiReact, color: '#61DAFB' },
+  //   { name: 'Next.js', icon: SiNextdotjs, color: '#000000' },
+  //   { name: 'Typescript', icon: SiTypescript, color: '#3178C6' },
+  //   { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06B6D4' },
+  //   { name: 'Node.js', icon: SiNodedotjs, color: '#339933' },
+  //   { name: 'MongoDB', icon: SiMongodb, color: '#47A248' },
+  // ];
 
   return (
-    <section id="about" className="relative py-20 bg-black overflow-hidden">
+    <section id="about" className="relative py-12 bg-black overflow-hidden">
       <RadialGradientBackground variant='about' />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-20">
         {/* Main Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start mt-8">
           {/* Left Column - Content */}
-          <div className="flex flex-col gap-12">
-            <div className="flex flex-col gap-8">
+          <div className="flex flex-col gap-8">
+            <div className="flex flex-col gap-4">
               <FadeIn delay={60}>
                 <div className="inline-flex items-center gap-2.5 px-5 py-2.5 border border-primary/30 bg-primary/10 rounded-full w-fit">
                   <Code2 className="w-4 h-4 text-primary" />
@@ -38,39 +38,21 @@ const About = () => {
               </FadeIn>
 
               <FadeIn delay={100}>
-                <h2 className="text-4xl lg:text-5xl font-normal text-white leading-tight">
+                <h2 className="text-3xl lg:text-4xl font-normal text-white leading-tight">
                   Crafting Digital Experiences That Matters
                 </h2>
               </FadeIn>
 
               <FadeIn delay={200}>
                 <div className="flex flex-col gap-4">
-                  {PERSONAL_INFO.bio.map((paragraph, index) => {
+                  {PERSONAL_INFO.bio.map((paragraph, index) => (
                     <p key={index} className="text-base text-white/70 leading-relaxed">
                       {paragraph}
                     </p>
-                  })}
+                  ))}
                 </div>
               </FadeIn>
             </div>
-
-            <FadeIn delay={300}>
-              <div className="grid grid-cols-3 gap-8">
-                {ABOUT_STATS.map((stat, index) => {
-                  <div key={index} className="relative">
-                    <div
-                      className="absolute -left-4 top-0 w-1 h-full bg-linear-to-b from-primary via-primary/50 to-primary/20 rounded-full">
-                    </div>
-                    <div className="text-3xl font-normal text-white mb-2 font-mono">
-                      {stat.value}
-                    </div>
-                    <p className="text-sm text-white/60 leading-snug">
-                      {stat.label}
-                    </p>
-                  </div>
-                })}
-              </div>
-            </FadeIn>
 
             <FadeIn delay={400}>
               <button
@@ -84,7 +66,7 @@ const About = () => {
           </div>
 
           {/* Right Column - Info Grid */}
-          <FadeIn delay={200}>
+          <FadeIn delay={300}>
             <div className="grid grid-cols-2 gap-4">
               <div className="col-span-2 relative group">
                 <div
@@ -165,8 +147,26 @@ const About = () => {
             </div>
           </FadeIn>
 
+          {/* <FadeIn delay={400}>
+              <div className="grid grid-cols-3 gap-8">
+                {ABOUT_STATS.map((stat, index) => (
+                  <div key={index} className="relative">
+                    <div
+                      className="absolute -left-4 top-0 w-1 h-full bg-linear-to-b from-primary via-primary/50 to-primary/20 rounded-full">
+                    </div>
+                    <div className="text-3xl font-normal text-white mb-2 font-mono">
+                      {stat.value}
+                    </div>
+                    <p className="text-sm text-white/60 leading-snug">
+                      {stat.label}
+                    </p>
+                  </div>
+                ))}
+              </div>
+          </FadeIn> */}
+
           {/* Skills Grid Section */}
-          <FadeIn delay={500}>
+          {/* <FadeIn delay={500}>
             <div className="flex flex-col items-center gap-8">
               <div className="text-center">
                 <h3 className="text-2xl font-normal text-white mb-2">
@@ -178,7 +178,7 @@ const About = () => {
               </div>
 
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 w-full max-w-4xl">
-                {skills.map((skill, i) => {
+                {skills.map((skill, i) => (
                   <div key={i}
                     className="group relative bg-white/5 hover:bg-white/10 border border-white/10 hover:border-primary/50 rounded-2xl p-6 flex flex-col items-center justify-center gap-3 transition-all duration-300 hover:scale-105"
                   >
@@ -187,15 +187,14 @@ const About = () => {
                       {skill.name}
                     </div>
 
-                    {/* Hover Glow Effect */}
                     <div
                       className="absolute inset-0 bg-linear-to-br from-primary/0 to-primary/0 group-hover:from-primary/10 group-hover:to-primary/10 rounded-2xl transition-all duration-300">
                     </div>
                   </div>
-                })}
+                ))}
               </div>
             </div>
-          </FadeIn>
+          </FadeIn> */}
         </div>
       </div>
     </section>

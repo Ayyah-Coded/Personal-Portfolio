@@ -1,6 +1,6 @@
 import { useState } from "react";
-import FadeIn from "../animations/FadeIn";
 import { LinkedInIcon } from "../icons";
+import FadeIn from "../animations/FadeIn";
 import { SiGithub, SiX } from "@icons-pack/react-simple-icons";
 import { Mail, MapPin, MessageSquare, Send } from "lucide-react";
 import { PERSONAL_INFO, SOCIAL_LINKS } from "../../utils/constants";
@@ -52,23 +52,23 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative py-20 bg-black overflow-hidden">
+    <section id="contact" className="relative py-4 pt-12 bg-black overflow-hidden">
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 opacity-30 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/20 opacity-30 rounded-full blur-3xl" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary/10 opacity-30 rounded-full blur-3xl" />
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-12">
         <FadeIn delay={0}>
-          <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
+          <div className="text-center mb-12">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-4">
               <MessageSquare className="w-4 h-4 text-primary" />
               <span className="text-sm text-primary font-medium tracking-wider uppercase">
                 Get In Touch
               </span>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-normal text-white mb-4">
+            <h2 className="text-4xl lg:text-4xl font-normal text-white mb-2">
               Let's Work Together
             </h2>
             <p className="text-lg text-white/60 max-w-2xl mx-auto">
@@ -77,10 +77,10 @@ const Contact = () => {
           </div>
         </FadeIn>
 
-        <div className="grid md:grid-cols-2 gap-12">
+        <div className="grid md:grid-cols-2 gap-20">
           <FadeIn delay={100}>
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-              <form onSubmit={handleSubmit} className="space-y-6">
+            <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
+              <form onSubmit={handleSubmit} className="space-y-2">
                 <div>
                   <label htmlFor="name" className="block text-sm font-medium text-white/80 mb-2">
                     Name
@@ -92,7 +92,7 @@ const Contact = () => {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Your name"
-                    className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
+                    className="w-full px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
                   />
                 </div>
 
@@ -107,7 +107,7 @@ const Contact = () => {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="your.email@expample.com"
-                    className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
+                    className="w-full px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
                   />
                 </div>
 
@@ -120,9 +120,9 @@ const Contact = () => {
                     name="message"
                     value={formData.message}
                     onChange={handleChange}
-                    rows={5}
+                    rows={4}
                     placeholder="your.email@expample.com"
-                    className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300 resize-none"
+                    className="w-full px-4 py-2 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300 resize-none"
                   />
                 </div>
 
@@ -131,7 +131,7 @@ const Contact = () => {
                   className="w-full px-6 py-3 bg-linear-to-r from-primary/10 to-primary text-white font-medium rounded-xl hover:shadow-2xl hover:shadow-primary/30 transition-all duration-300 flex items-center justify-center gap-2 group"
                 >
                   <span>Send Message</span>
-                  <Send className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" />
+                  <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
                 </button>
 
                 {status.message && (
@@ -149,9 +149,9 @@ const Contact = () => {
 
           {/* Contact Info */}
           <FadeIn delay={200}>
-            <div className="space-y-8">
+            <div className="space-y-6">
               <div>
-                <h3 className="text-2xl font-semibold text-white mb-4">
+                <h3 className="text-2xl font-semibold text-white mb-2">
                   Let's Connect
                 </h3>
                 <p className="text-white/60 leading-relaxed">
@@ -161,14 +161,14 @@ const Contact = () => {
 
               <div className="space-y-4">
                 <div
-                  className="group relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300"
+                  className="group relative bg-white/5 border border-white/10 rounded-2xl p-3 hover:border-primary/30 transition-all duration-300"
                 >
                   <div className="flex items-start gap-4">
-                    <div className="p-3 bg-linear-to-br from-primary/20 to-primary/20 border border-primary/30 rounded-xl">
-                      <Mail className="w-6 h-6 text-primary" />
+                    <div className="p-2 bg-linear-to-br from-primary/20 to-primary/20 border border-primary/30 rounded-xl">
+                      <Mail className="w-3 h-3 text-primary" />
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm text-white/60 mb-1">Email</p>
+                      <p className="text-sm text-white/60 mb-0">Email</p>
                       <a
                         href={`mailto:${PERSONAL_INFO.email}`}
                         className="text-white hover:text-[#A8FF8D] transition-colors font-medium"
@@ -184,14 +184,14 @@ const Contact = () => {
                 </div>
 
                 <div
-                  className="group relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300"
+                  className="group relative bg-white/5 border border-white/10 rounded-2xl p-3 hover:border-primary/30 transition-all duration-300"
                 >
                   <div className="flex items-start gap-4">
-                    <div className="p-3 bg-linear-to-br from-primary/20 to-primary/20 border border-primary/30 rounded-xl">
-                      <MapPin className="w-6 h-6 text-primary" />
+                    <div className="p-2 bg-linear-to-br from-primary/20 to-primary/20 border border-primary/30 rounded-xl">
+                      <MapPin className="w-3 h-3 text-primary" />
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm text-white/60 mb-1">Location</p>
+                      <p className="text-sm text-white/60 mb-0">Location</p>
                       <p className="text-white font-medium">{PERSONAL_INFO.location}</p>
                     </div>
                   </div>
@@ -203,9 +203,9 @@ const Contact = () => {
               </div>
 
               <div>
-                <p className="text-sm text-white/60 mb-4">
+                {/* <p className="text-xl text-white/60 mb-4">
                   Connect With Me
-                </p>
+                </p> */}
                 <div className="flex gap-4">
                   {Object.entries(SOCIAL_LINKS).slice(0, 3).map((platform, url) => {
                     const Icon = socialIcons[platform];

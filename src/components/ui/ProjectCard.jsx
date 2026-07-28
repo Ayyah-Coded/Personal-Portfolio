@@ -9,7 +9,7 @@ const ProjectCard = ({ project }) => {
     <div
       className="group relative bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-primary/30 transition-all duration-300"
     >
-      <div className="relative h-64 overflow-hidden">
+      <div className="relative h-60 overflow-hidden">
         <img src={image} alt={title}
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
         />
@@ -24,7 +24,7 @@ const ProjectCard = ({ project }) => {
               rel='noopener noreferrer' title="View Demo"
               className="p-2.5 bg-white/10 backdrop-blur-md rounded-lg border border-white/20 hover:bg-primary/30 hover:border-primary/50 transition-all duration-300 hover:scale-110"
             >
-              <ExternalLink className="w-4 h-4 text-white" />
+              <ExternalLink className="w-3 h-3 text-white" />
             </a>
           )}
 
@@ -34,7 +34,7 @@ const ProjectCard = ({ project }) => {
               rel='noopener noreferrer' title="View Code"
               className="p-2.5 bg-white/10 backdrop-blur-md rounded-lg border border-white/20 hover:bg-primary/30 hover:border-primary/50 transition-all duration-300 hover:scale-110"
             >
-              <SiGithub className="w-4 h-4 text-white" />
+              <SiGithub className="w-3 h-3 text-white" />
             </a>
           )}
         </div>
@@ -46,9 +46,9 @@ const ProjectCard = ({ project }) => {
         </div>
       </div>
 
-      <div className="p-6 space-y-4">
+      <div className="p-3 space-y-2">
         <div>
-          <h3 className="text-xl font-semibold text-white mb-2 group-hover:text-[#A8FF8D] transition-colors duration-300">
+          <h3 className="text-xl font-semibold text-white mb-1 group-hover:text-[#A8FF8D] transition-colors duration-300">
             {title}
           </h3>
           <p className="text-white/60 text-sm leading-relaxed line-clamp-2">
@@ -56,11 +56,11 @@ const ProjectCard = ({ project }) => {
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-1">
           {technologies?.map((tech) => (
             <span
               key={tech}
-              className="px-3 py-1 text-sm font-medium text-primary bg-primary/10 border border-primary/20 rounded-lg hover:bg-primary/20 transition-colors duration-200"
+              className="px-1 py-1 text-sm font-medium text-primary bg-primary/10 border border-primary/20 rounded-lg hover:bg-primary/20 transition-colors duration-200"
             >
               {tech}
             </span>
@@ -68,8 +68,8 @@ const ProjectCard = ({ project }) => {
         </div>
 
         {metrics && (
-          <div className="flex items-center gap-2 border-t border-white/10">
-            <TrendingUp className="w-4 h-4 text-green-400" />
+          <div className="flex items-center gap-4 pt-2 border-t border-white/10">
+            <TrendingUp className="w-4 h-6 text-green-400" />
             <p className="text-sm font-medium text-green-400">{metrics}</p>
           </div>
         )}

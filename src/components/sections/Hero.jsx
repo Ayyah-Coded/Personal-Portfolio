@@ -11,18 +11,19 @@ import { SiMongodb, SiNextdotjs, SiNodedotjs, SiReact, SiTailwindcss } from "rea
 
 const Hero = () => {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden bg-black">
+    <section className="relative pt-20 min-h-screen flex items-center overflow-hidden bg-black">
       <RadialGradientBackground variant="hero" />
 
+
       {/* Content Container */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 py-8 w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-2 lg:h-[500px] gap-4 items-start">
           {/* Left Column - Content */}
           <div className="text-left">
             <FadeIn delay={0} >
               <div
-                className="inline-flex items-center gap-2.5 px-[18px] py-[11px] mb-8 
-                bg-linear-to-r via-primary/15 to-primary/20 border border-primary/20 rounded-full"
+                className="inline-flex items-center gap-2.5 px-[18px] py-[11px] mb-4 
+                  bg-linear-to-r via-primary/15 to-primary/20 border border-primary/20 rounded-full"
               >
                 <Star className="w-4 h-4 text-white fill-white" />
                 <span className="text-xs md:text-sm text-white tracking-[1.2px]">
@@ -32,14 +33,14 @@ const Hero = () => {
             </FadeIn>
 
             <FadeIn delay={100}>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-normal text-white mb-6 leading-tight">
-                FULL-STACK SOFTWARE ENGINEER PORTFOLIO
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-normal text-white mb-6 leading-tight">
+                FULL-STACK DEVELOPER PORTFOLIO
               </h1>
             </FadeIn>
 
             <FadeIn delay={200}>
               <p className="text-lg text-white/70 max-w-[550px] mb-8">
-                Building modern, scalable web apps
+                Fullstack Developer building scalable web platforms, distributed backend systems, AI-powered applications and modern cloud-native experiences, transforming ideas into exceptional digital experiences
               </p>
             </FadeIn>
 
@@ -50,7 +51,7 @@ const Hero = () => {
               >
                 <div
                   className="relative z-10 bg-white text-[#212121] rounded-[17px] 
-                  px-[26px] py-[13px] text-base font-medium border border-white"
+                    px-[26px] py-[13px] text-base font-medium border border-white"
                 >
                   Get in Touch
                 </div>
@@ -59,7 +60,7 @@ const Hero = () => {
 
             <FadeIn delay={400}>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-10 max-w-full">
-                {STATS.map((stat, i) => {
+                {STATS.map((stat, i) => (
                   <div key={i} className="text-left border-r border-white/50 pr-10 last:border-r-0">
                     <div className="text-2xl font-normal text-primary mb-[8px] font-mono">
                       {stat.value}
@@ -68,7 +69,7 @@ const Hero = () => {
                       {stat.label}
                     </p>
                   </div>
-                })}
+                ))}
               </div>
             </FadeIn>
           </div>
@@ -76,7 +77,7 @@ const Hero = () => {
           {/* Right Column - My Image */}
           <FadeIn delay={200}>
             <div className="relative">
-              <div className="relative overflow-hidden rounded-2xl aspect-[4/5] max-w-[500px] ml-auto group">
+              <div className="relative overflow-hidden rounded-2xl h-[500px] max-w-[500px] ml-auto group">
                 <div className="absolute inset-0 rounded-2xl overflow-hidden">
                   <div className="absolute inset-[-2px]  bg-linear-to-r from-primary/20 via-primary/10 to-primary animate-spin-slow rounded-2xl"></div>
                 </div>
@@ -84,30 +85,33 @@ const Hero = () => {
                 {/* Image Container */}
                 <div className="relative rounded-2xl overflow-hidden m-[1px] h-[calc(100%-2px)]">
                   <img
-                    src="/ayyah-portrait.png"
+                    src="/developer-portrait.jpg"
                     alt="Ayyah Portrait"
                     className="w-full h-full object-cover"
                   />
                 </div>
 
                 {/* Technology Logos */}
-                <div className="absolute bottom-6 left-6 z-20">
+                <div className="absolute bottom-3 left-2 z-20">
                   <FadeIn delay={500}>
-                    <div className="flex items-center gap-4 bg-black/40 backdrop-blur-sm border border-white/10 rounded-full px-6 py-3">
-                      <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
-                        <SiReact className="w-full h-full text-primary" /></div>
-                    </div>
-                    <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
-                      <SiNodedotjs className="w-full h-full text-primary" />
-                    </div>
-                    <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
-                      <SiNextdotjs className="w-full h-full text-primary" />
-                    </div>
-                    <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
-                      <SiTailwindcss className="w-full h-full text-primary" />
-                    </div>
-                    <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
-                      <SiMongodb className="w-full h-full text-primary" />
+                    <div
+                      className="flex items-center gap-4 bg-black/40 backdrop-blur-sm border border-white/10 rounded-full px-6 py-3"
+                    >
+                      <div className="w-4 h-4 flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                        <SiReact className="w-full h-full text-primary" />
+                      </div>
+                      <div className="w-4 h-4 flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                        <SiNodedotjs className="w-full h-full text-primary" />
+                      </div>
+                      <div className="w-4 h-4 flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                        <SiNextdotjs className="w-full h-full text-primary" />
+                      </div>
+                      <div className="w-4 h-4 flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                        <SiTailwindcss className="w-full h-full text-primary" />
+                      </div>
+                      <div className="w-4 h-4 flex items-center justify-center hover:scale-110 transition-transform duration-300">
+                        <SiMongodb className="w-full h-full text-primary" />
+                      </div>
                     </div>
                   </FadeIn>
                 </div>
@@ -121,7 +125,7 @@ const Hero = () => {
       {/* Scroll Indicator */}
       <button
         onClick={() => scrollToSection('about')}
-        className="absolute bottom-8 left-[1/2] -translate-x-[1/2] animate-bounce"
+        className="absolute bottom-1 left-1/2 -translate-x-1/2 animate-bounce"
       >
         <ChevronDown className="w-8 h-8 text-primary" />
       </button>

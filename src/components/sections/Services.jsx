@@ -6,7 +6,7 @@ import { services } from "../../data/services";
 
 const Services = () => {
   return (
-    <section id="services" className="relative py-20 bg-black overflow-hidden">
+    <section id="services" className="relative py-2 bg-black overflow-hidden">
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 opacity-20 rounded-full blur-3xl" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-primary/20 opacity-20 rounded-full blur-3xl" />
@@ -23,14 +23,14 @@ const Services = () => {
           backgroundSize: '30px 30px'
         }}
       />
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-16">
         <FadeIn delay={0}>
-          <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
+          <div className="text-center mb-8">
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-4">
               <Icons.Wrench className="w-4 h-4 text-primary" />
               <span className="text-sm text-primary font-medium tracking-wider uppercase">What I Offer</span>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-normal text-white mb-4 max-w-2xl mx-auto">
+            <h2 className="text-4xl lg:text-4xl font-normal text-white mb-4 max-w-2xl mx-auto">
               Built for Innovation. Design for Best Results.
             </h2>
             <p className="text-lg text-white/60 max-w-xl mx-auto">
@@ -46,13 +46,13 @@ const Services = () => {
             return (
               <FadeIn key={index} delay={100 + index * 100}>
                 <div
-                  className="relative bg-white/5 border border-white/10 rounded-3xl p-8 hover:border-primary/30 transition-all duration-300 h-full min-h-[280px] flex flex-col"
+                  className="relative bg-white/5 border border-white/10 rounded-3xl p-4 hover:border-primary/30 transition-all duration-300 h-full min-h-[160px] flex flex-col"
                 >
-                  <div className="mb-6">
+                  <div className="mb-2">
                     <div
-                      className="w-16 h-16 rounded-2xl bg-primary/20 border border-primary/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
+                      className="w-8 h-8 rounded-2xl bg-primary/20 border border-primary/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
                     >
-                      <IconComponent className="w-8 h-8 text-primary" />
+                      <IconComponent className="w-4 h-4 text-primary" />
                     </div>
                   </div>
 
@@ -81,13 +81,13 @@ const Services = () => {
             return (
               <FadeIn key={service.id} delay={300 + index * 100}>
                 <div
-                  className="group relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300 h-full"
+                  className="group relative bg-white/5 border border-white/10 rounded-2xl p-3 hover:border-primary/30 transition-all duration-300 h-full"
                 >
                   <div className="mb-4">
                     <div
-                      className="w-12 h-12 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
+                      className="w-6 h-6 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
                     >
-                      <IconComponent className="w-6 h-6 text-primary" />
+                      <IconComponent className="w-3 h-3 text-primary" />
                     </div>
                   </div>
 
